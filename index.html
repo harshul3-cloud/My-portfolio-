@@ -1,18 +1,21 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
   <meta name="google-site-verification" content="5o1g_zK2JtPjmjubIE9Hkkof_VdvI7o9jNAb8vl441s" />
-  <title>Harshul Shah | Portfolio</title>
+  <meta name="description" content="Portfolio of Harshul Shah — 11th-grade Science student, IIT-JEE Aspirant, and AI Developer building Harsh AI and personal voice assistants." />
+  <link rel="canonical" href="https://harshul3-cloud.github.io/My-portfolio-/" />
+  <title>Harshul Shah | Portfolio & Projects</title>
   <style>
     :root {
       --bg-color: #03070b;
       --accent-color: #00e5ff;
+      --accent-secondary: #0086ff;
       --text-main: #ffffff;
       --text-muted: #94a3b8;
-      --card-bg: rgba(6, 18, 30, 0.4);
-      --card-border: rgba(0, 229, 255, 0.15);
+      --card-bg: rgba(6, 18, 30, 0.45);
+      --card-border: rgba(0, 229, 255, 0.16);
     }
 
     * {
@@ -40,14 +43,15 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 24px 6%;
+      padding: 20px 6%;
       position: fixed;
       top: 0;
       left: 0;
       width: 100%;
       z-index: 100;
-      background: rgba(3, 7, 11, 0.7);
-      backdrop-filter: blur(12px);
+      background: rgba(3, 7, 11, 0.78);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
     }
 
     .logo-container {
@@ -64,7 +68,7 @@
 
     .logo-sub {
       font-size: 0.65rem;
-      color: #00e5ff;
+      color: var(--accent-color);
       letter-spacing: 3px;
       margin-top: 4px;
       font-weight: 600;
@@ -76,13 +80,14 @@
       background: rgba(255, 255, 255, 0.03);
       padding: 8px 24px;
       border-radius: 30px;
-      border: 1px solid rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.06);
     }
 
     nav a {
       color: var(--text-muted);
       text-decoration: none;
       font-size: 0.85rem;
+      font-weight: 500;
       transition: color 0.3s;
     }
 
@@ -91,80 +96,96 @@
     }
 
     .connect-btn {
-      border: 1px solid rgba(0, 229, 255, 0.4);
+      border: 1px solid rgba(0, 229, 255, 0.45);
       padding: 10px 20px;
       border-radius: 8px;
       color: var(--accent-color);
-      text-decoration: none;
+      background: rgba(0, 229, 255, 0.04);
       font-size: 0.85rem;
       font-weight: 600;
-      background: rgba(0, 229, 255, 0.02);
+      cursor: pointer;
       transition: all 0.3s ease;
     }
 
     .connect-btn:hover {
-      background: rgba(0, 229, 255, 0.1);
-      box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+      background: rgba(0, 229, 255, 0.14);
+      box-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
       transform: translateY(-1px);
     }
 
     .section-container {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 0 4%;
+      padding: 0 5%;
     }
 
     main {
-      margin-top: 140px;
+      margin-top: 130px;
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
-      gap: 40px;
+      gap: 44px;
       align-items: center;
-      min-height: 70vh;
+      min-height: 75vh;
     }
 
     .hero-tag {
-      color: #00e5ff;
+      color: var(--accent-color);
       font-size: 0.85rem;
       font-weight: 600;
       letter-spacing: 1px;
-      margin-bottom: 24px;
-      opacity: 0.85;
+      margin-bottom: 20px;
+      opacity: 0.9;
     }
 
     h1.hero-title {
-      font-size: 4rem;
+      font-size: 3.9rem;
       font-weight: 800;
       line-height: 1.1;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     h1.hero-title span {
-      color: #00e5ff;
+      color: var(--accent-color);
       background: linear-gradient(to right, #00e5ff, #0086ff);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     h2.hero-subtitle {
-      font-size: 1.6rem;
+      font-size: 1.5rem;
       font-weight: 600;
       color: #e2e8f0;
       margin-bottom: 20px;
+      min-height: 2.2rem;
+    }
+
+    .typing-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.3em;
+      background-color: var(--accent-color);
+      margin-left: 4px;
+      vertical-align: middle;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
     }
 
     .hero-desc {
       color: var(--text-muted);
-      line-height: 1.6;
-      font-size: 0.95rem;
-      margin-bottom: 40px;
+      line-height: 1.65;
+      font-size: 0.96rem;
+      margin-bottom: 36px;
       max-width: 600px;
     }
 
     .cta-group {
       display: flex;
       gap: 16px;
-      margin-bottom: 48px;
+      margin-bottom: 40px;
       flex-wrap: wrap;
     }
 
@@ -172,60 +193,74 @@
       background-color: var(--accent-color);
       color: #03070b;
       font-weight: 700;
-      padding: 14px 28px;
+      padding: 13px 26px;
       border-radius: 8px;
       text-decoration: none;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
     }
 
     .btn-filled:hover {
       background-color: #66efff;
-      box-shadow: 0 0 25px rgba(0, 229, 255, 0.4);
+      box-shadow: 0 0 25px rgba(0, 229, 255, 0.45);
       transform: translateY(-2px);
     }
 
     .btn-outline {
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.03);
       color: var(--text-main);
       font-weight: 600;
-      padding: 14px 28px;
+      padding: 13px 26px;
       border-radius: 8px;
       text-decoration: none;
-      font-size: 0.95rem;
-      transition: all 0.3s;
+      font-size: 0.92rem;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
     }
 
     .btn-outline:hover {
-      border-color: rgba(255, 255, 255, 0.4);
-      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--accent-color);
+      background: rgba(0, 229, 255, 0.07);
+      transform: translateY(-2px);
     }
 
     .verified-profiles {
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       color: var(--text-muted);
       letter-spacing: 1px;
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 12px;
+      flex-wrap: wrap;
     }
 
     .profile-card {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 20px;
-      padding: 30px;
-      backdrop-filter: blur(10px);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      padding: 28px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
       text-align: center;
+      transition: transform 0.35s ease, border-color 0.35s ease;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0, 229, 255, 0.4);
     }
 
     .img-frame {
       width: 100%;
       border-radius: 12px;
       overflow: hidden;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       aspect-ratio: 4/3;
       background: #0d2535;
       display: flex;
@@ -240,9 +275,9 @@
     }
 
     .card-spec {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .card-spec span {
@@ -250,7 +285,7 @@
     }
 
     .card-stats {
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       font-weight: 600;
     }
 
@@ -258,22 +293,22 @@
       color: var(--accent-color);
     }
 
-    .achievements-section {
-      padding: 80px 0;
+    .content-section {
+      padding: 75px 0;
     }
 
     .section-title {
-      font-size: 2.2rem;
+      font-size: 2.1rem;
       font-weight: 800;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
 
     .section-subtitle {
       color: var(--text-muted);
-      font-size: 1rem;
-      margin-bottom: 40px;
+      font-size: 0.98rem;
+      margin-bottom: 38px;
     }
 
     .grid-layout {
@@ -282,32 +317,75 @@
       gap: 24px;
     }
 
-    .achievement-card {
-      background: rgba(6, 18, 30, 0.3);
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      border-radius: 14px;
-      padding: 24px;
-      transition: all 0.3s ease;
+    .portfolio-card {
+      background: rgba(6, 18, 30, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 16px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.65s ease, transform 0.65s ease, border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
     }
 
-    .achievement-card:hover {
+    .portfolio-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .portfolio-card:hover {
       border-color: var(--accent-color);
-      background: rgba(6, 18, 30, 0.6);
-      transform: translateY(-4px);
-      box-shadow: 0 10px 20px rgba(0, 229, 255, 0.05);
+      background: rgba(6, 18, 30, 0.68);
+      transform: translateY(-5px);
+      box-shadow: 0 12px 26px rgba(0, 229, 255, 0.08);
+    }
+
+    .card-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
     }
 
     .card-badge {
-      font-size: 0.7rem;
+      font-size: 0.72rem;
       text-transform: uppercase;
       color: var(--accent-color);
       font-weight: 700;
       letter-spacing: 1px;
-      margin-bottom: 8px;
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: #4ade80;
+      background: rgba(74, 222, 128, 0.1);
+      border: 1px solid rgba(74, 222, 128, 0.3);
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: #4ade80;
+      animation: pulse 1.6s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+      70% { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
     }
 
     .card-title {
-      font-size: 1.25rem;
+      font-size: 1.28rem;
       font-weight: 700;
       margin-bottom: 12px;
       color: #f1f5f9;
@@ -315,20 +393,138 @@
 
     .card-text {
       color: var(--text-muted);
-      font-size: 0.9rem;
-      line-height: 1.5;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      margin-bottom: 20px;
+    }
+
+    .tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .tech-tag {
+      font-size: 0.72rem;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      margin-top: 40px;
+    }
+
+    /* Interactive Connect Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 12, 0.8);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      padding: 20px;
+    }
+
+    .modal-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-box {
+      background: #071522;
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      border-radius: 18px;
+      max-width: 420px;
+      width: 100%;
+      padding: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      transform: scale(0.95);
+      transition: transform 0.25s ease;
+    }
+
+    .modal-overlay.open .modal-box {
+      transform: scale(1);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .modal-header h3 {
+      font-size: 1.3rem;
+      color: var(--text-main);
+    }
+
+    .close-modal {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .close-modal:hover {
+      color: var(--accent-color);
+    }
+
+    .modal-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .modal-link-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .modal-link-item:hover {
+      border-color: var(--accent-color);
+      background: rgba(0, 229, 255, 0.08);
     }
 
     @media (max-width: 900px) {
       header nav { display: none; }
       main {
         grid-template-columns: 1fr;
-        margin-top: 100px;
+        margin-top: 105px;
         text-align: center;
       }
-      .hero-desc { margin: 0 auto 40px auto; }
+      .hero-desc { margin: 0 auto 32px auto; }
       .cta-group { justify-content: center; }
-      h1.hero-title { font-size: 2.8rem; }
+      .verified-profiles { justify-content: center; }
+      h1.hero-title { font-size: 2.7rem; }
+      h2.hero-subtitle { font-size: 1.25rem; }
     }
   </style>
 </head>
@@ -341,10 +537,10 @@
     </div>
     <nav>
       <a href="#" class="active">Home</a>
+      <a href="#projects">My Works</a>
       <a href="#achievements">Achievements</a>
-      <a href="#achievements">Academics</a>
     </nav>
-    <a href="#" class="connect-btn">Let's Connect</a>
+    <button class="connect-btn" id="openConnectBtn">Let's Connect</button>
   </header>
 
   <div class="section-container">
@@ -352,17 +548,20 @@
       <div class="hero-left">
         <div class="hero-tag">● 11th Grade &bull; Science Stream &bull; IIT-JEE Prep Mode</div>
         <h1 class="hero-title">Hello, I'm <span>Harshul Shah</span></h1>
-        <h2 class="hero-subtitle">Top Performer | Physics, Chemistry & Math Enthusiast</h2>
+        <h2 class="hero-subtitle">
+          <span id="typed-text"></span><span class="typing-cursor"></span>
+        </h2>
         <p class="hero-desc">
-          Driven 11th-grade science student focused on mastering core concepts in Physics, Chemistry, and Mathematics. Consistently achieving top academic standing while actively preparing for competitive engineering entrance exams.
+          Driven 11th-grade science student focused on mastering core concepts in Physics, Chemistry, and Mathematics. Consistently achieving top academic standing while building practical AI web apps and preparing for competitive engineering entrance exams.
         </p>
         
         <div class="cta-group">
-          <a href="#achievements" class="btn-filled">View Achievements &rarr;</a>
+          <a href="#projects" class="btn-filled">Explore My Works &rarr;</a>
+          <a href="#achievements" class="btn-outline">View Achievements</a>
         </div>
 
         <div class="verified-profiles">
-          BENCHMARKS: &nbsp; <span style="color:#00e5ff; font-weight:600;">Active JEE Aspirant</span>
+          FOCUS: <span style="color:#00e5ff; font-weight:600;">IIT-JEE &amp; AI Development</span>
         </div>
       </div>
 
@@ -372,7 +571,7 @@
             <img src="https://i.ibb.co/60RL7MjJ/IMG-20221205-220710.jpg" alt="Harshul Shah">
           </div>
           <div class="card-spec">
-            <span>⬡</span> Focus: Engineering Foundations & IIT-JEE
+            <span>⬡</span> Focus: Engineering Foundations &amp; IIT-JEE
           </div>
           <div class="card-stats">
             School Standing: <span>Topper</span> &bull; Status: <span>Active</span>
@@ -381,54 +580,219 @@
       </div>
     </main>
 
-    <!-- Visual Grid Panel for Milestones -->
-    <section id="achievements" class="achievements-section">
-      <h2 class="section-title">Milestones & Achievements</h2>
+    <!-- My Works & Projects Section -->
+    <section id="projects" class="content-section">
+      <h2 class="section-title">My Works &amp; Projects</h2>
+      <p class="section-subtitle">Interactive AI web applications and personal software builds.</p>
+      
+      <div class="grid-layout">
+        
+        <!-- Project 1: Harsh AI -->
+        <div class="portfolio-card" style="transition-delay: 0s;">
+          <div>
+            <div class="card-top-row">
+              <span class="card-badge">Artificial Intelligence</span>
+              <span class="live-pill"><span class="live-dot"></span> LIVE</span>
+            </div>
+            <h3 class="card-title">Harsh AI</h3>
+            <p class="card-text">
+              An interactive web-based AI assistant designed for fast, intelligent answers, problem-solving, and everyday productivity directly in your browser.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">AI API</span>
+            </div>
+          </div>
+          <div>
+            <a href="https://harshul3-cloud.github.io/Harsh-ai/" target="_blank" rel="noopener noreferrer" class="btn-filled" style="padding: 10px 20px; font-size: 0.85rem;">
+              Launch Harsh AI &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: Personal JARVIS Assistant -->
+        <div class="portfolio-card" style="transition-delay: 0.15s;">
+          <div>
+            <div class="card-top-row">
+              <span class="card-badge">Automation &amp; Python</span>
+              <span class="live-pill" style="color: #00e5ff; background: rgba(0,229,255,0.1); border-color: rgba(0,229,255,0.3);">IN DEV</span>
+            </div>
+            <h3 class="card-title">Personal JARVIS Assistant</h3>
+            <p class="card-text">
+              A custom voice-activated assistant engineered in Python with local memory persistence and Android device automation triggers.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Gemini API</span>
+              <span class="tech-tag">JSON Memory</span>
+              <span class="tech-tag">Android Automation</span>
+            </div>
+          </div>
+          <div>
+            <a href="https://github.com/harshul3-cloud" target="_blank" rel="noopener noreferrer" class="btn-outline" style="padding: 10px 20px; font-size: 0.85rem;">
+              View GitHub Profile &rarr;
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Milestones & Achievements Section -->
+    <section id="achievements" class="content-section">
+      <h2 class="section-title">Milestones &amp; Achievements</h2>
       <p class="section-subtitle">A showcase of competitive exam preparation and scholastic accomplishments.</p>
       
       <div class="grid-layout">
         
         <!-- Card 1 -->
-        <div class="achievement-card">
-          <div class="card-badge">Public Speaking</div>
-          <h3 class="card-title">Won Debate Certificate</h3>
-          <p class="card-text">Awarded primary certification for clear communication, structured argumentation, and exceptional presentation skills in school debate competitions.</p>
+        <div class="portfolio-card" style="transition-delay: 0s;">
+          <div>
+            <div class="card-top-row">
+              <span class="card-badge">Public Speaking</span>
+            </div>
+            <h3 class="card-title">Won Debate Certificate</h3>
+            <p class="card-text" style="margin-bottom: 0;">
+              Awarded primary certification for clear communication, structured argumentation, and exceptional presentation skills in school debate competitions.
+            </p>
+          </div>
         </div>
 
         <!-- Card 2 -->
-        <div class="achievement-card">
-          <div class="card-badge">Mathematics</div>
-          <h3 class="card-title">Maths Project Certificate</h3>
-                    <p class="card-text">Awarded certification for analytical problem-solving and excellence in school mathematics project work.</p>
+        <div class="portfolio-card" style="transition-delay: 0.15s;">
+          <div>
+            <div class="card-top-row">
+              <span class="card-badge">Mathematics</span>
+            </div>
+            <h3 class="card-title">Maths Project Certificate</h3>
+            <p class="card-text" style="margin-bottom: 0;">
+              Recognized with official certification for analytical problem-solving, precision, and excellence in school mathematics project work.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="portfolio-card" style="transition-delay: 0.3s;">
+          <div>
+            <div class="card-top-row">
+              <span class="card-badge">Academic Exhibition</span>
+            </div>
+            <h3 class="card-title">Maths Exhibition Appreciation</h3>
+            <p class="card-text" style="margin-bottom: 0;">
+              Honored with school appreciation for demonstrating applied mathematical concepts and interactive models at the annual mathematics exhibition.
+            </p>
+          </div>
         </div>
 
       </div>
     </section>
-
-    <!-- Projects / My Works Section -->
-    <section id="projects" class="achievements-section">
-      <h2 class="section-title">My Works & Projects</h2>
-      <p class="section-subtitle">Interactive web applications and personal AI development builds.</p>
-      
-      <div class="grid-layout">
-        
-        <!-- Harsh AI Card -->
-        <div class="achievement-card">
-          <div class="card-badge">Artificial Intelligence</div>
-          <h3 class="card-title">Harsh AI</h3>
-          <p class="card-text" style="margin-bottom: 20px;">
-            An interactive AI assistant web application designed for fast, intelligent responses and everyday productivity.
-          </p>
-          <a href="https://harshul3-cloud.github.io/Harsh-ai/" target="_blank" rel="noopener noreferrer" class="btn-filled" style="display: inline-block; padding: 10px 20px; font-size: 0.85rem;">
-            Launch Harsh AI &rarr;
-          </a>
-        </div>
-
-      </div>
-    </section>
-
   </div>
+
+  <footer>
+    Built by <strong>Harshul Shah</strong> &bull; Hosted on GitHub Pages
+  </footer>
+
+  <!-- Interactive Connect Modal -->
+  <div class="modal-overlay" id="connectModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Connect with Harshul</h3>
+        <button class="close-modal" id="closeConnectBtn">&times;</button>
+      </div>
+      <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5;">
+        Explore my live AI builds, check out my GitHub repositories, or share my portfolio link.
+      </p>
+      <div class="modal-links">
+        <a href="https://harshul3-cloud.github.io/Harsh-ai/" target="_blank" rel="noopener noreferrer" class="modal-link-item">
+          <span>🚀 Try Harsh AI Web App</span>
+          <span style="color: var(--accent-color);">&rarr;</span>
+        </a>
+        <a href="https://github.com/harshul3-cloud" target="_blank" rel="noopener noreferrer" class="modal-link-item">
+          <span>💻 GitHub (@harshul3-cloud)</span>
+          <span style="color: var(--accent-color);">&rarr;</span>
+        </a>
+        <button type="button" class="modal-link-item" id="copyPortfolioBtn">
+          <span id="copyBtnText">📋 Copy Portfolio Link</span>
+          <span style="color: var(--accent-color);">Copy</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 1. Hero Typing Animation
+    const phrases = [
+      "IIT-JEE Aspirant | Physics, Chemistry & Math",
+      "AI Developer & Builder of Harsh AI",
+      "Top Academic Performer | Problem Solver"
+    ];
+    let phraseIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    const typedEl = document.getElementById("typed-text");
+
+    function typeLoop() {
+      const currentPhrase = phrases[phraseIndex];
+      if (isDeleting) {
+        typedEl.textContent = currentPhrase.substring(0, charIndex - 1);
+        charIndex--;
+      } else {
+        typedEl.textContent = currentPhrase.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      let speed = isDeleting ? 35 : 65;
+
+      if (!isDeleting && charIndex === currentPhrase.length) {
+        speed = 1800;
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        phraseIndex = (phraseIndex + 1) % phrases.length;
+        speed = 350;
+      }
+
+      setTimeout(typeLoop, speed);
+    }
+    typeLoop();
+
+    // 2. Responsive Scroll-Reveal Fade-Up Animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll(".portfolio-card").forEach((card) => {
+      observer.observe(card);
+    });
+
+    // 3. Interactive "Let's Connect" Modal
+    const modal = document.getElementById("connectModal");
+    const openBtn = document.getElementById("openConnectBtn");
+    const closeBtn = document.getElementById("closeConnectBtn");
+    const copyBtn = document.getElementById("copyPortfolioBtn");
+    const copyBtnText = document.getElementById("copyBtnText");
+
+    openBtn.addEventListener("click", () => modal.classList.add("open"));
+    closeBtn.addEventListener("click", () => modal.classList.remove("open"));
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.classList.remove("open");
+    });
+
+    copyBtn.addEventListener("click", () => {
+      navigator.clipboard.writeText("https://harshul3-cloud.github.io/My-portfolio-/");
+      copyBtnText.textContent = "✅ Link Copied to Clipboard!";
+      setTimeout(() => {
+        copyBtnText.textContent = "📋 Copy Portfolio Link";
+      }, 2200);
+    });
+  </script>
 
 </body>
 </html>
-
